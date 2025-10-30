@@ -1,5 +1,11 @@
 # Iris Flower Classification
 
+![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.x-orange.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Dataset](https://img.shields.io/badge/Dataset-Iris-green.svg)
+![Status](https://img.shields.io/badge/Status-Active-success.svg)
+
 This project builds a machine learning model that classifies iris flowers into their species based on sepal and petal measurements. It is a simple and clear example of how supervised learning works in Python.
 
 ## Overview
